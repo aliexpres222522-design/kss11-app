@@ -25,6 +25,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.aliexpres222522.ks11schedule",
       "adaptiveIcon": {
         "foregroundImage": "./assets/icon.png",
         "backgroundColor": "#0f1222"
